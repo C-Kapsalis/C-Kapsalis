@@ -56,6 +56,7 @@ I enjoy exploring how documentation, structured knowledge and engineering practi
 
 ## Connect
 
+- [Portfolio Website](https://c-kapsalis.github.io/)
 - [GitHub](https://github.com/C-Kapsalis)
 - [LinkedIn](https://www.linkedin.com/in/christoforos-kapsalis/)
 - [Second Read Studio](https://secondread.studio)
